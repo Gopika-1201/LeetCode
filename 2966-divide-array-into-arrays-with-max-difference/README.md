@@ -2,5 +2,5 @@
 
 Difficulty: Medium  
 Language: C++  
-Submitted: 2026-12-09T14:50:59.000Z  
+Submitted: 2026-12-09T14:54:35.000Z  
 LeetCode: https://leetcode.com/problems/divide-array-into-arrays-with-max-difference/
