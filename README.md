@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/Gopika-1201/LeetCode/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3838-weighted-word-mapping](https://github.com/Gopika-1201/LeetCode/tree/master/3838-weighted-word-mapping) |
 | [3843-first-element-with-unique-frequency](https://github.com/Gopika-1201/LeetCode/tree/master/3843-first-element-with-unique-frequency) |
+| [3904-smallest-stable-index-ii](https://github.com/Gopika-1201/LeetCode/tree/master/3904-smallest-stable-index-ii) |
 | [3978-unique-middle-element](https://github.com/Gopika-1201/LeetCode/tree/master/3978-unique-middle-element) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Gopika-1201/LeetCode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Dynamic Programming
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Gopika-1201/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [3904-smallest-stable-index-ii](https://github.com/Gopika-1201/LeetCode/tree/master/3904-smallest-stable-index-ii) |
 ## Memoization
 |  |
 | ------- |
