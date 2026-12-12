@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Gopika-1201/LeetCode/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/Gopika-1201/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Gopika-1201/LeetCode/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/Gopika-1201/LeetCode/tree/master/0263-ugly-number) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Gopika-1201/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Gopika-1201/LeetCode/tree/master/0006-zigzag-conversion) |
+| [0043-multiply-strings](https://github.com/Gopika-1201/LeetCode/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Gopika-1201/LeetCode/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Gopika-1201/LeetCode/tree/master/0072-edit-distance) |
 | [0301-remove-invalid-parentheses](https://github.com/Gopika-1201/LeetCode/tree/master/0301-remove-invalid-parentheses) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Gopika-1201/LeetCode/tree/master/0043-multiply-strings) |
 | [3174-clear-digits](https://github.com/Gopika-1201/LeetCode/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/Gopika-1201/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/Gopika-1201/LeetCode/tree/master/3838-weighted-word-mapping) |
