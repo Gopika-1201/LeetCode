@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Gopika-1201/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Gopika-1201/LeetCode/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/Gopika-1201/LeetCode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Gopika-1201/LeetCode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Gopika-1201/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Gopika-1201/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Gopika-1201/LeetCode/tree/master/0039-combination-sum) |
+| [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
 | [0301-remove-invalid-parentheses](https://github.com/Gopika-1201/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Search
 |  |
@@ -239,4 +241,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Gopika-1201/LeetCode/tree/master/0493-reverse-pairs) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
