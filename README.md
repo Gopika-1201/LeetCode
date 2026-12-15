@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Gopika-1201/LeetCode/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/Gopika-1201/LeetCode/tree/master/0063-unique-paths-ii) |
+| [0078-subsets](https://github.com/Gopika-1201/LeetCode/tree/master/0078-subsets) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Gopika-1201/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/Gopika-1201/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Gopika-1201/LeetCode/tree/master/0213-house-robber-ii) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/Gopika-1201/LeetCode/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Gopika-1201/LeetCode/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/Gopika-1201/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Search
 |  |
@@ -245,4 +247,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Gopika-1201/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
