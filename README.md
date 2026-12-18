@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Gopika-1201/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Gopika-1201/LeetCode/tree/master/0039-combination-sum) |
+| [0041-first-missing-positive](https://github.com/Gopika-1201/LeetCode/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Gopika-1201/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Gopika-1201/LeetCode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Gopika-1201/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Gopika-1201/LeetCode/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Gopika-1201/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0771-jewels-and-stones](https://github.com/Gopika-1201/LeetCode/tree/master/0771-jewels-and-stones) |
