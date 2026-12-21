@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/Gopika-1201/LeetCode/tree/master/0292-nim-game) |
 | [1518-water-bottles](https://github.com/Gopika-1201/LeetCode/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Gopika-1201/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
+| [2582-pass-the-pillow](https://github.com/Gopika-1201/LeetCode/tree/master/2582-pass-the-pillow) |
 | [3894-traffic-signal-color](https://github.com/Gopika-1201/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Gopika-1201/LeetCode/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Breadth-First Search
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Gopika-1201/LeetCode/tree/master/0043-multiply-strings) |
 | [1518-water-bottles](https://github.com/Gopika-1201/LeetCode/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/Gopika-1201/LeetCode/tree/master/1688-count-of-matches-in-tournament) |
+| [2582-pass-the-pillow](https://github.com/Gopika-1201/LeetCode/tree/master/2582-pass-the-pillow) |
 | [3174-clear-digits](https://github.com/Gopika-1201/LeetCode/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/Gopika-1201/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/Gopika-1201/LeetCode/tree/master/3838-weighted-word-mapping) |
