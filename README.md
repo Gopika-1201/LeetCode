@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Gopika-1201/LeetCode/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/Gopika-1201/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Gopika-1201/LeetCode/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/Gopika-1201/LeetCode/tree/master/0089-gray-code) |
 | [0263-ugly-number](https://github.com/Gopika-1201/LeetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Gopika-1201/LeetCode/tree/master/0292-nim-game) |
 | [1518-water-bottles](https://github.com/Gopika-1201/LeetCode/tree/master/1518-water-bottles) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Gopika-1201/LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Gopika-1201/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Gopika-1201/LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Gopika-1201/LeetCode/tree/master/0089-gray-code) |
 | [0301-remove-invalid-parentheses](https://github.com/Gopika-1201/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Search
 |  |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Gopika-1201/LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Gopika-1201/LeetCode/tree/master/0089-gray-code) |
 ## Brainteaser
 |  |
 | ------- |
